@@ -1,0 +1,1082 @@
+[
+    {
+        "frame_index": 0,
+        "timestamp": 0.0,
+        "motion_score": 1.0,
+        "face_detected": true
+    },
+    {
+        "frame_index": 42,
+        "timestamp": 0.72,
+        "motion_score": 0.6658968925476074,
+        "face_detected": true
+    },
+    {
+        "frame_index": 130,
+        "timestamp": 2.22,
+        "motion_score": 0.4023725390434265,
+        "face_detected": true
+    },
+    {
+        "frame_index": 210,
+        "timestamp": 3.59,
+        "motion_score": 0.6384272575378418,
+        "face_detected": true
+    },
+    {
+        "frame_index": 286,
+        "timestamp": 4.89,
+        "motion_score": 0.5972083806991577,
+        "face_detected": true
+    },
+    {
+        "frame_index": 534,
+        "timestamp": 9.13,
+        "motion_score": 1.0603824853897095,
+        "face_detected": true
+    },
+    {
+        "frame_index": 570,
+        "timestamp": 9.74,
+        "motion_score": 1.2555432319641113,
+        "face_detected": true
+    },
+    {
+        "frame_index": 664,
+        "timestamp": 11.35,
+        "motion_score": 0.8706090450286865,
+        "face_detected": true
+    },
+    {
+        "frame_index": 716,
+        "timestamp": 12.24,
+        "motion_score": 0.46193501353263855,
+        "face_detected": true
+    },
+    {
+        "frame_index": 792,
+        "timestamp": 13.54,
+        "motion_score": 0.7065508365631104,
+        "face_detected": true
+    },
+    {
+        "frame_index": 840,
+        "timestamp": 14.36,
+        "motion_score": 0.9028500318527222,
+        "face_detected": true
+    },
+    {
+        "frame_index": 866,
+        "timestamp": 14.8,
+        "motion_score": 1.625909686088562,
+        "face_detected": true
+    },
+    {
+        "frame_index": 878,
+        "timestamp": 15.0,
+        "motion_score": 0.9402084350585938,
+        "face_detected": true
+    },
+    {
+        "frame_index": 896,
+        "timestamp": 15.31,
+        "motion_score": 1.391418218612671,
+        "face_detected": true
+    },
+    {
+        "frame_index": 918,
+        "timestamp": 15.69,
+        "motion_score": 1.3506653308868408,
+        "face_detected": true
+    },
+    {
+        "frame_index": 932,
+        "timestamp": 15.93,
+        "motion_score": 1.2264153957366943,
+        "face_detected": true
+    },
+    {
+        "frame_index": 936,
+        "timestamp": 16.0,
+        "motion_score": 0.31461289525032043,
+        "face_detected": true
+    },
+    {
+        "frame_index": 980,
+        "timestamp": 16.75,
+        "motion_score": 1.57716703414917,
+        "face_detected": true
+    },
+    {
+        "frame_index": 1014,
+        "timestamp": 17.33,
+        "motion_score": 2.526918649673462,
+        "face_detected": true
+    },
+    {
+        "frame_index": 1044,
+        "timestamp": 17.84,
+        "motion_score": 1.4933961629867554,
+        "face_detected": true
+    },
+    {
+        "frame_index": 1076,
+        "timestamp": 18.39,
+        "motion_score": 2.11134934425354,
+        "face_detected": true
+    },
+    {
+        "frame_index": 1100,
+        "timestamp": 18.8,
+        "motion_score": 2.067171096801758,
+        "face_detected": true
+    },
+    {
+        "frame_index": 1118,
+        "timestamp": 19.11,
+        "motion_score": 0.6182639598846436,
+        "face_detected": true
+    },
+    {
+        "frame_index": 1164,
+        "timestamp": 19.89,
+        "motion_score": 1.4894300699234009,
+        "face_detected": true
+    },
+    {
+        "frame_index": 1224,
+        "timestamp": 20.92,
+        "motion_score": 1.276225209236145,
+        "face_detected": true
+    },
+    {
+        "frame_index": 1242,
+        "timestamp": 21.23,
+        "motion_score": 0.6931872367858887,
+        "face_detected": true
+    },
+    {
+        "frame_index": 1252,
+        "timestamp": 21.4,
+        "motion_score": 0.37328922748565674,
+        "face_detected": true
+    },
+    {
+        "frame_index": 1282,
+        "timestamp": 21.91,
+        "motion_score": 0.7475273609161377,
+        "face_detected": true
+    },
+    {
+        "frame_index": 1360,
+        "timestamp": 23.24,
+        "motion_score": 1.0900620222091675,
+        "face_detected": true
+    },
+    {
+        "frame_index": 1464,
+        "timestamp": 25.02,
+        "motion_score": 1.7910233736038208,
+        "face_detected": true
+    },
+    {
+        "frame_index": 1528,
+        "timestamp": 26.11,
+        "motion_score": 0.8949933052062988,
+        "face_detected": true
+    },
+    {
+        "frame_index": 1640,
+        "timestamp": 28.03,
+        "motion_score": 1.1579350233078003,
+        "face_detected": true
+    },
+    {
+        "frame_index": 1740,
+        "timestamp": 29.74,
+        "motion_score": 0.9915086030960083,
+        "face_detected": true
+    },
+    {
+        "frame_index": 1770,
+        "timestamp": 30.25,
+        "motion_score": 0.5982762575149536,
+        "face_detected": true
+    },
+    {
+        "frame_index": 1790,
+        "timestamp": 30.59,
+        "motion_score": 0.32791221141815186,
+        "face_detected": true
+    },
+    {
+        "frame_index": 1948,
+        "timestamp": 33.29,
+        "motion_score": 0.7275481224060059,
+        "face_detected": true
+    },
+    {
+        "frame_index": 1994,
+        "timestamp": 34.08,
+        "motion_score": 1.1363588571548462,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2048,
+        "timestamp": 35.0,
+        "motion_score": 0.8852952122688293,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2068,
+        "timestamp": 35.34,
+        "motion_score": 0.9975837469100952,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2080,
+        "timestamp": 35.55,
+        "motion_score": 0.5946931838989258,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2090,
+        "timestamp": 35.72,
+        "motion_score": 1.1083509922027588,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2114,
+        "timestamp": 36.13,
+        "motion_score": 1.3256967067718506,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2140,
+        "timestamp": 36.57,
+        "motion_score": 1.237218976020813,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2150,
+        "timestamp": 36.74,
+        "motion_score": 0.7886408567428589,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2204,
+        "timestamp": 37.67,
+        "motion_score": 1.0565884113311768,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2224,
+        "timestamp": 38.01,
+        "motion_score": 0.7128432989120483,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2232,
+        "timestamp": 38.14,
+        "motion_score": 0.6376194357872009,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2240,
+        "timestamp": 38.28,
+        "motion_score": 0.5688310861587524,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2276,
+        "timestamp": 38.9,
+        "motion_score": 1.731144666671753,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2318,
+        "timestamp": 39.61,
+        "motion_score": 1.2465832233428955,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2604,
+        "timestamp": 44.5,
+        "motion_score": 0.6184014678001404,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2664,
+        "timestamp": 45.53,
+        "motion_score": 1.1354546546936035,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2674,
+        "timestamp": 45.7,
+        "motion_score": 1.3931883573532104,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2702,
+        "timestamp": 46.18,
+        "motion_score": 1.925038456916809,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2728,
+        "timestamp": 46.62,
+        "motion_score": 1.6686640977859497,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2790,
+        "timestamp": 47.68,
+        "motion_score": 0.8137009143829346,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2852,
+        "timestamp": 48.74,
+        "motion_score": 0.6958463191986084,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2888,
+        "timestamp": 49.36,
+        "motion_score": 0.8549435138702393,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2914,
+        "timestamp": 49.8,
+        "motion_score": 1.2332762479782104,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2968,
+        "timestamp": 50.72,
+        "motion_score": 0.7520729303359985,
+        "face_detected": true
+    },
+    {
+        "frame_index": 2990,
+        "timestamp": 51.1,
+        "motion_score": 0.7604836821556091,
+        "face_detected": true
+    },
+    {
+        "frame_index": 3060,
+        "timestamp": 52.29,
+        "motion_score": 0.8057951927185059,
+        "face_detected": true
+    },
+    {
+        "frame_index": 3076,
+        "timestamp": 52.57,
+        "motion_score": 0.46579909324645996,
+        "face_detected": true
+    },
+    {
+        "frame_index": 3092,
+        "timestamp": 52.84,
+        "motion_score": 0.5619255304336548,
+        "face_detected": true
+    },
+    {
+        "frame_index": 3154,
+        "timestamp": 53.9,
+        "motion_score": 0.6433812379837036,
+        "face_detected": true
+    },
+    {
+        "frame_index": 3188,
+        "timestamp": 54.48,
+        "motion_score": 1.645890235900879,
+        "face_detected": true
+    },
+    {
+        "frame_index": 3236,
+        "timestamp": 55.3,
+        "motion_score": 1.4124820232391357,
+        "face_detected": true
+    },
+    {
+        "frame_index": 3308,
+        "timestamp": 56.53,
+        "motion_score": 1.7012656927108765,
+        "face_detected": true
+    },
+    {
+        "frame_index": 3364,
+        "timestamp": 57.49,
+        "motion_score": 0.7127575278282166,
+        "face_detected": true
+    },
+    {
+        "frame_index": 3406,
+        "timestamp": 58.21,
+        "motion_score": 0.45266667008399963,
+        "face_detected": true
+    },
+    {
+        "frame_index": 3568,
+        "timestamp": 60.98,
+        "motion_score": 0.8593448996543884,
+        "face_detected": true
+    },
+    {
+        "frame_index": 3600,
+        "timestamp": 61.52,
+        "motion_score": 0.9651952385902405,
+        "face_detected": true
+    },
+    {
+        "frame_index": 3624,
+        "timestamp": 61.93,
+        "motion_score": 1.7620316743850708,
+        "face_detected": true
+    },
+    {
+        "frame_index": 3652,
+        "timestamp": 62.41,
+        "motion_score": 1.0560261011123657,
+        "face_detected": true
+    },
+    {
+        "frame_index": 3666,
+        "timestamp": 62.65,
+        "motion_score": 0.9776694774627686,
+        "face_detected": true
+    },
+    {
+        "frame_index": 3706,
+        "timestamp": 63.33,
+        "motion_score": 1.3108497858047485,
+        "face_detected": true
+    },
+    {
+        "frame_index": 3724,
+        "timestamp": 63.64,
+        "motion_score": 0.5926918387413025,
+        "face_detected": true
+    },
+    {
+        "frame_index": 3864,
+        "timestamp": 66.03,
+        "motion_score": 1.1010243892669678,
+        "face_detected": true
+    },
+    {
+        "frame_index": 3894,
+        "timestamp": 66.55,
+        "motion_score": 0.8469315767288208,
+        "face_detected": true
+    },
+    {
+        "frame_index": 3922,
+        "timestamp": 67.03,
+        "motion_score": 0.6149811148643494,
+        "face_detected": true
+    },
+    {
+        "frame_index": 3936,
+        "timestamp": 67.27,
+        "motion_score": 0.44848698377609253,
+        "face_detected": true
+    },
+    {
+        "frame_index": 3960,
+        "timestamp": 67.68,
+        "motion_score": 0.4746353030204773,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4014,
+        "timestamp": 68.6,
+        "motion_score": 0.9361754059791565,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4086,
+        "timestamp": 69.83,
+        "motion_score": 1.1509394645690918,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4108,
+        "timestamp": 70.2,
+        "motion_score": 1.1774898767471313,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4114,
+        "timestamp": 70.31,
+        "motion_score": 0.2752702236175537,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4128,
+        "timestamp": 70.55,
+        "motion_score": 0.5586400628089905,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4140,
+        "timestamp": 70.75,
+        "motion_score": 0.8849899172782898,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4144,
+        "timestamp": 70.82,
+        "motion_score": 0.5363141894340515,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4180,
+        "timestamp": 71.44,
+        "motion_score": 1.2970452308654785,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4186,
+        "timestamp": 71.54,
+        "motion_score": 0.5473582744598389,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4188,
+        "timestamp": 71.57,
+        "motion_score": 0.26607605814933777,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4192,
+        "timestamp": 71.64,
+        "motion_score": 0.2541902959346771,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4204,
+        "timestamp": 71.85,
+        "motion_score": 1.1542574167251587,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4210,
+        "timestamp": 71.95,
+        "motion_score": 0.4549217224121094,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4260,
+        "timestamp": 72.8,
+        "motion_score": 0.9993649125099182,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4302,
+        "timestamp": 73.52,
+        "motion_score": 1.0998176336288452,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4320,
+        "timestamp": 73.83,
+        "motion_score": 0.7494196891784668,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4326,
+        "timestamp": 73.93,
+        "motion_score": 0.4754241406917572,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4366,
+        "timestamp": 74.61,
+        "motion_score": 0.5660582780838013,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4414,
+        "timestamp": 75.43,
+        "motion_score": 0.6415353417396545,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4428,
+        "timestamp": 75.67,
+        "motion_score": 0.7615151405334473,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4432,
+        "timestamp": 75.74,
+        "motion_score": 0.22913792729377747,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4450,
+        "timestamp": 76.05,
+        "motion_score": 1.2859580516815186,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4462,
+        "timestamp": 76.25,
+        "motion_score": 0.8123961091041565,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4486,
+        "timestamp": 76.66,
+        "motion_score": 0.899065375328064,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4518,
+        "timestamp": 77.21,
+        "motion_score": 0.4634917080402374,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4540,
+        "timestamp": 77.59,
+        "motion_score": 1.4127048254013062,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4548,
+        "timestamp": 77.72,
+        "motion_score": 0.7431866526603699,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4552,
+        "timestamp": 77.79,
+        "motion_score": 0.2729891836643219,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4564,
+        "timestamp": 78.0,
+        "motion_score": 1.0151488780975342,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4632,
+        "timestamp": 79.16,
+        "motion_score": 0.9879422187805176,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4644,
+        "timestamp": 79.36,
+        "motion_score": 1.0284950733184814,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4680,
+        "timestamp": 79.98,
+        "motion_score": 1.210747241973877,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4696,
+        "timestamp": 80.25,
+        "motion_score": 0.9123110771179199,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4710,
+        "timestamp": 80.49,
+        "motion_score": 1.8182286024093628,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4728,
+        "timestamp": 80.8,
+        "motion_score": 1.2566497325897217,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4738,
+        "timestamp": 80.97,
+        "motion_score": 0.49151021242141724,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4750,
+        "timestamp": 81.18,
+        "motion_score": 1.303431510925293,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4762,
+        "timestamp": 81.38,
+        "motion_score": 1.8962926864624023,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4786,
+        "timestamp": 81.79,
+        "motion_score": 2.2765562534332275,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4804,
+        "timestamp": 82.1,
+        "motion_score": 1.3455729484558105,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4822,
+        "timestamp": 82.41,
+        "motion_score": 0.6401053071022034,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4840,
+        "timestamp": 82.71,
+        "motion_score": 0.4974771738052368,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4876,
+        "timestamp": 83.33,
+        "motion_score": 0.813340425491333,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4890,
+        "timestamp": 83.57,
+        "motion_score": 0.901589035987854,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4912,
+        "timestamp": 83.95,
+        "motion_score": 0.9890965819358826,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4938,
+        "timestamp": 84.39,
+        "motion_score": 1.4579858779907227,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4950,
+        "timestamp": 84.59,
+        "motion_score": 1.0367209911346436,
+        "face_detected": true
+    },
+    {
+        "frame_index": 4974,
+        "timestamp": 85.0,
+        "motion_score": 2.221580982208252,
+        "face_detected": true
+    },
+    {
+        "frame_index": 5034,
+        "timestamp": 86.03,
+        "motion_score": 1.990842342376709,
+        "face_detected": true
+    },
+    {
+        "frame_index": 5146,
+        "timestamp": 87.94,
+        "motion_score": 1.198777198791504,
+        "face_detected": true
+    },
+    {
+        "frame_index": 5188,
+        "timestamp": 88.66,
+        "motion_score": 0.6313512921333313,
+        "face_detected": true
+    },
+    {
+        "frame_index": 5290,
+        "timestamp": 90.4,
+        "motion_score": 1.5092471837997437,
+        "face_detected": true
+    },
+    {
+        "frame_index": 5338,
+        "timestamp": 91.23,
+        "motion_score": 0.9111804962158203,
+        "face_detected": true
+    },
+    {
+        "frame_index": 5404,
+        "timestamp": 92.35,
+        "motion_score": 1.089812159538269,
+        "face_detected": true
+    },
+    {
+        "frame_index": 5474,
+        "timestamp": 93.55,
+        "motion_score": 0.7317618131637573,
+        "face_detected": true
+    },
+    {
+        "frame_index": 5494,
+        "timestamp": 93.89,
+        "motion_score": 0.6721183061599731,
+        "face_detected": true
+    },
+    {
+        "frame_index": 5540,
+        "timestamp": 94.68,
+        "motion_score": 0.9771616458892822,
+        "face_detected": true
+    },
+    {
+        "frame_index": 5570,
+        "timestamp": 95.19,
+        "motion_score": 1.0154778957366943,
+        "face_detected": true
+    },
+    {
+        "frame_index": 5596,
+        "timestamp": 95.63,
+        "motion_score": 0.9990253448486328,
+        "face_detected": true
+    },
+    {
+        "frame_index": 5626,
+        "timestamp": 96.15,
+        "motion_score": 1.267642855644226,
+        "face_detected": true
+    },
+    {
+        "frame_index": 5674,
+        "timestamp": 96.97,
+        "motion_score": 1.3534942865371704,
+        "face_detected": true
+    },
+    {
+        "frame_index": 5822,
+        "timestamp": 99.5,
+        "motion_score": 1.8519059419631958,
+        "face_detected": true
+    },
+    {
+        "frame_index": 5858,
+        "timestamp": 100.11,
+        "motion_score": 0.8030374646186829,
+        "face_detected": true
+    },
+    {
+        "frame_index": 5954,
+        "timestamp": 101.75,
+        "motion_score": 1.2040456533432007,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6184,
+        "timestamp": 105.68,
+        "motion_score": 1.5379042625427246,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6238,
+        "timestamp": 106.61,
+        "motion_score": 1.1123020648956299,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6290,
+        "timestamp": 107.49,
+        "motion_score": 0.7326922416687012,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6326,
+        "timestamp": 108.11,
+        "motion_score": 1.2231085300445557,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6340,
+        "timestamp": 108.35,
+        "motion_score": 0.7142540812492371,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6360,
+        "timestamp": 108.69,
+        "motion_score": 1.0905965566635132,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6386,
+        "timestamp": 109.14,
+        "motion_score": 1.1464470624923706,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6396,
+        "timestamp": 109.31,
+        "motion_score": 2.3465263843536377,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6400,
+        "timestamp": 109.37,
+        "motion_score": 0.8612778782844543,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6410,
+        "timestamp": 109.55,
+        "motion_score": 1.0628904104232788,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6444,
+        "timestamp": 110.13,
+        "motion_score": 1.3891890048980713,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6462,
+        "timestamp": 110.43,
+        "motion_score": 1.2202643156051636,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6540,
+        "timestamp": 111.77,
+        "motion_score": 1.46107816696167,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6554,
+        "timestamp": 112.01,
+        "motion_score": 0.6618105173110962,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6588,
+        "timestamp": 112.59,
+        "motion_score": 0.6993642449378967,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6610,
+        "timestamp": 112.96,
+        "motion_score": 0.7082228064537048,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6628,
+        "timestamp": 113.27,
+        "motion_score": 0.5282842516899109,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6634,
+        "timestamp": 113.37,
+        "motion_score": 0.3889824151992798,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6644,
+        "timestamp": 113.54,
+        "motion_score": 0.7702679634094238,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6658,
+        "timestamp": 113.78,
+        "motion_score": 0.5809679627418518,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6670,
+        "timestamp": 113.99,
+        "motion_score": 0.3174609839916229,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6728,
+        "timestamp": 114.98,
+        "motion_score": 0.5298985838890076,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6736,
+        "timestamp": 115.12,
+        "motion_score": 0.5943302512168884,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6746,
+        "timestamp": 115.29,
+        "motion_score": 0.5976335406303406,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6772,
+        "timestamp": 115.73,
+        "motion_score": 1.5279878377914429,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6826,
+        "timestamp": 116.65,
+        "motion_score": 0.8629587888717651,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6850,
+        "timestamp": 117.07,
+        "motion_score": 0.8746656179428101,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6892,
+        "timestamp": 117.78,
+        "motion_score": 0.8014693260192871,
+        "face_detected": true
+    },
+    {
+        "frame_index": 6938,
+        "timestamp": 118.57,
+        "motion_score": 1.1824346780776978,
+        "face_detected": true
+    },
+    {
+        "frame_index": 7020,
+        "timestamp": 119.97,
+        "motion_score": 1.1653571128845215,
+        "face_detected": true
+    },
+    {
+        "frame_index": 7034,
+        "timestamp": 120.21,
+        "motion_score": 1.047295331954956,
+        "face_detected": true
+    },
+    {
+        "frame_index": 7050,
+        "timestamp": 120.48,
+        "motion_score": 1.188601016998291,
+        "face_detected": true
+    },
+    {
+        "frame_index": 7084,
+        "timestamp": 121.06,
+        "motion_score": 1.4065314531326294,
+        "face_detected": true
+    },
+    {
+        "frame_index": 7124,
+        "timestamp": 121.75,
+        "motion_score": 0.6514083743095398,
+        "face_detected": true
+    }
+]
