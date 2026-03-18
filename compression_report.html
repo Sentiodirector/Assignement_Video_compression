@@ -1,0 +1,79 @@
+
+    <html>
+    <head>
+        <title>Video Compression Report</title>
+        <style>
+            body {
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                background-color: #f4f4f9;
+                color: #333;
+                margin: 0;
+                padding: 20px;
+            }
+            h1 {
+                color: #4CAF50;
+                text-align: center;
+            }
+            .report-container {
+                max-width: 600px;
+                margin: 0 auto;
+                background-color: #fff;
+                padding: 20px;
+                border-radius: 10px;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-top: 20px;
+            }
+            th, td {
+                padding: 12px;
+                text-align: left;
+            }
+            th {
+                background-color: #4CAF50;
+                color: white;
+            }
+            tr:nth-child(even) {
+                background-color: #f2f2f2;
+            }
+            p {
+                font-size: 1rem;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="report-container">
+            <h1>🎬 Video Compression Report</h1>
+            <table>
+                <tr>
+                    <th>Metric</th>
+                    <th>Value</th>
+                </tr>
+                <tr>
+                    <td>Original Size</td>
+                    <td>585.71 MB</td>
+                </tr>
+                <tr>
+                    <td>Compressed Size</td>
+                    <td>14.91 MB</td>
+                </tr>
+                <tr>
+                    <td>Size Reduction</td>
+                    <td>97.45%</td>
+                </tr>
+                <tr>
+                    <td>Total Time</td>
+                    <td>210.29 sec</td>
+                </tr>
+                <tr>
+                    <td>Frames Kept</td>
+                    <td>253</td>
+                </tr>
+            </table>
+            <p>Segments saved to <strong>segments_kept.json</strong></p>
+        </div>
+    </body>
+    </html>
+    
