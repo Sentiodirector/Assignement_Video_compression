@@ -182,14 +182,3 @@ comfortably exceeded while the processing load drops significantly.
 
 On a standard 25-30 fps CCTV feed, the 4x real-time target would be met
 without any compromise on compression quality.
-
----
-
-## Repository
-
-GitHub: https://github.com/Sentiodirector/Assignement_Video_compression.git  
-Branch: FirstName_LastName_RollNumber
-
----
-
-*Sentio Mind · 2026*
