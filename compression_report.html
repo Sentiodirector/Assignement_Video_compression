@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Video Compression Report</title>
+<style>
+  body { font-family: Arial, sans-serif; padding: 40px; max-width: 900px; margin: auto; }
+  h1 { color: #222; }
+  .stats { display: flex; flex-wrap: wrap; gap: 20px; margin: 20px 0; }
+  .box { background: #f0f0f0; padding: 20px; border-radius: 8px; min-width: 140px; }
+  .box h2 { margin: 0; font-size: 1.8rem; color: #333; }
+  .box p { margin: 5px 0 0; color: #666; font-size: 0.9rem; }
+  table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+  th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+  th { background: #333; color: white; }
+  tr:nth-child(even) { background: #f9f9f9; }
+</style>
+</head>
+<body>
+<h1>Video Compression Report</h1>
+
+<div class="stats">
+  <div class="box"><h2>585.7 MB</h2><p>Original Size</p></div>
+  <div class="box"><h2>13.7 MB</h2><p>Compressed Size</p></div>
+  <div class="box"><h2>97.7%</h2><p>Reduction</p></div>
+  <div class="box"><h2>276</h2><p>Frames Kept</p></div>
+  <div class="box"><h2>7169</h2><p>Total Frames</p></div>
+  <div class="box"><h2>122.5s</h2><p>Duration</p></div>
+</div>
+
+<h2>Why Frames Were Kept</h2>
+<p><b>first_frame</b>: 1 frames (0%)</p>
+<p><b>motion</b>: 268 frames (97%)</p>
+<p><b>face</b>: 7 frames (3%)</p>
+
+
+<h2>Frame Log (first 200)</h2>
+<table>
+<tr><th>Frame Index</th><th>Timestamp</th><th>Reason</th></tr>
+<tr><td>0</td><td>0.00s</td><td>first_frame</td></tr>
+<tr><td>5</td><td>0.09s</td><td>motion</td></tr>
+<tr><td>19</td><td>0.32s</td><td>motion</td></tr>
+<tr><td>141</td><td>2.41s</td><td>motion</td></tr>
+<tr><td>195</td><td>3.33s</td><td>motion</td></tr>
+<tr><td>231</td><td>3.95s</td><td>motion</td></tr>
+<tr><td>276</td><td>4.72s</td><td>motion</td></tr>
+<tr><td>339</td><td>5.79s</td><td>motion</td></tr>
+<tr><td>390</td><td>6.67s</td><td>motion</td></tr>
+<tr><td>441</td><td>7.54s</td><td>motion</td></tr>
+<tr><td>534</td><td>9.13s</td><td>motion</td></tr>
+<tr><td>546</td><td>9.33s</td><td>motion</td></tr>
+<tr><td>561</td><td>9.59s</td><td>motion</td></tr>
+<tr><td>576</td><td>9.84s</td><td>motion</td></tr>
+<tr><td>648</td><td>11.07s</td><td>motion</td></tr>
+<tr><td>740</td><td>12.65s</td><td>motion</td></tr>
+<tr><td>761</td><td>13.01s</td><td>motion</td></tr>
+<tr><td>791</td><td>13.52s</td><td>motion</td></tr>
+<tr><td>794</td><td>13.57s</td><td>motion</td></tr>
+<tr><td>827</td><td>14.13s</td><td>motion</td></tr>
+<tr><td>836</td><td>14.29s</td><td>motion</td></tr>
+<tr><td>857</td><td>14.65s</td><td>motion</td></tr>
+<tr><td>869</td><td>14.85s</td><td>motion</td></tr>
+<tr><td>878</td><td>15.00s</td><td>motion</td></tr>
+<tr><td>881</td><td>15.06s</td><td>motion</td></tr>
+<tr><td>893</td><td>15.26s</td><td>motion</td></tr>
+<tr><td>905</td><td>15.47s</td><td>motion</td></tr>
+<tr><td>923</td><td>15.77s</td><td>motion</td></tr>
+<tr><td>932</td><td>15.93s</td><td>motion</td></tr>
+<tr><td>944</td><td>16.13s</td><td>motion</td></tr>
+<tr><td>953</td><td>16.29s</td><td>motion</td></tr>
+<tr><td>983</td><td>16.80s</td><td>motion</td></tr>
+<tr><td>1010</td><td>17.26s</td><td>motion</td></tr>
+<tr><td>1022</td><td>17.47s</td><td>motion</td></tr>
+<tr><td>1034</td><td>17.67s</td><td>motion</td></tr>
+<tr><td>1055</td><td>18.03s</td><td>motion</td></tr>
+<tr><td>1070</td><td>18.29s</td><td>motion</td></tr>
+<tr><td>1085</td><td>18.54s</td><td>motion</td></tr>
+<tr><td>1103</td><td>18.85s</td><td>motion</td></tr>
+<tr><td>1118</td><td>19.11s</td><td>motion</td></tr>
+<tr><td>1133</td><td>19.36s</td><td>motion</td></tr>
+<tr><td>1160</td><td>19.82s</td><td>motion</td></tr>
+<tr><td>1196</td><td>20.44s</td><td>motion</td></tr>
+<tr><td>1236</td><td>21.12s</td><td>motion</td></tr>
+<tr><td>1251</td><td>21.38s</td><td>motion</td></tr>
+<tr><td>1260</td><td>21.53s</td><td>motion</td></tr>
+<tr><td>1273</td><td>21.76s</td><td>face</td></tr>
+<tr><td>1332</td><td>22.76s</td><td>motion</td></tr>
+<tr><td>1389</td><td>23.74s</td><td>motion</td></tr>
+<tr><td>1404</td><td>23.99s</td><td>motion</td></tr>
+<tr><td>1497</td><td>25.58s</td><td>motion</td></tr>
+<tr><td>1515</td><td>25.89s</td><td>motion</td></tr>
+<tr><td>1593</td><td>27.22s</td><td>motion</td></tr>
+<tr><td>1667</td><td>28.49s</td><td>motion</td></tr>
+<tr><td>1692</td><td>28.92s</td><td>face</td></tr>
+<tr><td>1754</td><td>29.98s</td><td>motion</td></tr>
+<tr><td>1816</td><td>31.04s</td><td>motion</td></tr>
+<tr><td>1840</td><td>31.45s</td><td>motion</td></tr>
+<tr><td>1897</td><td>32.42s</td><td>motion</td></tr>
+<tr><td>1951</td><td>33.34s</td><td>motion</td></tr>
+<tr><td>1966</td><td>33.60s</td><td>motion</td></tr>
+<tr><td>2023</td><td>34.57s</td><td>motion</td></tr>
+<tr><td>2047</td><td>34.98s</td><td>motion</td></tr>
+<tr><td>2062</td><td>35.24s</td><td>motion</td></tr>
+<tr><td>2080</td><td>35.55s</td><td>motion</td></tr>
+<tr><td>2089</td><td>35.70s</td><td>motion</td></tr>
+<tr><td>2101</td><td>35.91s</td><td>motion</td></tr>
+<tr><td>2107</td><td>36.01s</td><td>motion</td></tr>
+<tr><td>2113</td><td>36.11s</td><td>motion</td></tr>
+<tr><td>2140</td><td>36.57s</td><td>motion</td></tr>
+<tr><td>2161</td><td>36.93s</td><td>motion</td></tr>
+<tr><td>2197</td><td>37.55s</td><td>motion</td></tr>
+<tr><td>2209</td><td>37.75s</td><td>motion</td></tr>
+<tr><td>2215</td><td>37.85s</td><td>motion</td></tr>
+<tr><td>2224</td><td>38.01s</td><td>motion</td></tr>
+<tr><td>2232</td><td>38.14s</td><td>motion</td></tr>
+<tr><td>2255</td><td>38.54s</td><td>motion</td></tr>
+<tr><td>2282</td><td>39.00s</td><td>motion</td></tr>
+<tr><td>2315</td><td>39.56s</td><td>motion</td></tr>
+<tr><td>2366</td><td>40.43s</td><td>motion</td></tr>
+<tr><td>2411</td><td>41.20s</td><td>motion</td></tr>
+<tr><td>2609</td><td>44.59s</td><td>motion</td></tr>
+<tr><td>2657</td><td>45.41s</td><td>motion</td></tr>
+<tr><td>2665</td><td>45.54s</td><td>motion</td></tr>
+<tr><td>2671</td><td>45.65s</td><td>motion</td></tr>
+<tr><td>2689</td><td>45.95s</td><td>motion</td></tr>
+<tr><td>2707</td><td>46.26s</td><td>motion</td></tr>
+<tr><td>2722</td><td>46.52s</td><td>motion</td></tr>
+<tr><td>2737</td><td>46.77s</td><td>motion</td></tr>
+<tr><td>2746</td><td>46.93s</td><td>motion</td></tr>
+<tr><td>2755</td><td>47.08s</td><td>motion</td></tr>
+<tr><td>2773</td><td>47.39s</td><td>motion</td></tr>
+<tr><td>2827</td><td>48.31s</td><td>motion</td></tr>
+<tr><td>2878</td><td>49.18s</td><td>motion</td></tr>
+<tr><td>2890</td><td>49.39s</td><td>motion</td></tr>
+<tr><td>2896</td><td>49.49s</td><td>motion</td></tr>
+<tr><td>2909</td><td>49.71s</td><td>face</td></tr>
+<tr><td>2938</td><td>50.21s</td><td>motion</td></tr>
+<tr><td>2992</td><td>51.13s</td><td>motion</td></tr>
+<tr><td>3046</td><td>52.06s</td><td>motion</td></tr>
+<tr><td>3082</td><td>52.67s</td><td>motion</td></tr>
+<tr><td>3085</td><td>52.72s</td><td>motion</td></tr>
+<tr><td>3097</td><td>52.93s</td><td>motion</td></tr>
+<tr><td>3115</td><td>53.23s</td><td>motion</td></tr>
+<tr><td>3172</td><td>54.21s</td><td>motion</td></tr>
+<tr><td>3211</td><td>54.88s</td><td>motion</td></tr>
+<tr><td>3247</td><td>55.49s</td><td>motion</td></tr>
+<tr><td>3289</td><td>56.21s</td><td>motion</td></tr>
+<tr><td>3433</td><td>58.67s</td><td>motion</td></tr>
+<tr><td>3570</td><td>61.01s</td><td>motion</td></tr>
+<tr><td>3582</td><td>61.22s</td><td>motion</td></tr>
+<tr><td>3651</td><td>62.39s</td><td>motion</td></tr>
+<tr><td>3660</td><td>62.55s</td><td>motion</td></tr>
+<tr><td>3684</td><td>62.96s</td><td>motion</td></tr>
+<tr><td>3732</td><td>63.78s</td><td>motion</td></tr>
+<tr><td>3741</td><td>63.93s</td><td>motion</td></tr>
+<tr><td>3747</td><td>64.04s</td><td>motion</td></tr>
+<tr><td>3765</td><td>64.34s</td><td>motion</td></tr>
+<tr><td>3821</td><td>65.30s</td><td>face</td></tr>
+<tr><td>3852</td><td>65.83s</td><td>motion</td></tr>
+<tr><td>3876</td><td>66.24s</td><td>motion</td></tr>
+<tr><td>3891</td><td>66.50s</td><td>motion</td></tr>
+<tr><td>3927</td><td>67.11s</td><td>motion</td></tr>
+<tr><td>3936</td><td>67.27s</td><td>motion</td></tr>
+<tr><td>3966</td><td>67.78s</td><td>motion</td></tr>
+<tr><td>4032</td><td>68.91s</td><td>motion</td></tr>
+<tr><td>4059</td><td>69.37s</td><td>motion</td></tr>
+<tr><td>4095</td><td>69.98s</td><td>motion</td></tr>
+<tr><td>4122</td><td>70.44s</td><td>motion</td></tr>
+<tr><td>4140</td><td>70.75s</td><td>motion</td></tr>
+<tr><td>4143</td><td>70.80s</td><td>motion</td></tr>
+<tr><td>4155</td><td>71.01s</td><td>motion</td></tr>
+<tr><td>4173</td><td>71.32s</td><td>motion</td></tr>
+<tr><td>4179</td><td>71.42s</td><td>motion</td></tr>
+<tr><td>4188</td><td>71.57s</td><td>motion</td></tr>
+<tr><td>4197</td><td>71.73s</td><td>motion</td></tr>
+<tr><td>4203</td><td>71.83s</td><td>motion</td></tr>
+<tr><td>4209</td><td>71.93s</td><td>motion</td></tr>
+<tr><td>4215</td><td>72.03s</td><td>motion</td></tr>
+<tr><td>4251</td><td>72.65s</td><td>motion</td></tr>
+<tr><td>4263</td><td>72.85s</td><td>motion</td></tr>
+<tr><td>4278</td><td>73.11s</td><td>motion</td></tr>
+<tr><td>4293</td><td>73.37s</td><td>motion</td></tr>
+<tr><td>4311</td><td>73.67s</td><td>motion</td></tr>
+<tr><td>4320</td><td>73.83s</td><td>motion</td></tr>
+<tr><td>4326</td><td>73.93s</td><td>motion</td></tr>
+<tr><td>4338</td><td>74.14s</td><td>motion</td></tr>
+<tr><td>4350</td><td>74.34s</td><td>motion</td></tr>
+<tr><td>4374</td><td>74.75s</td><td>motion</td></tr>
+<tr><td>4398</td><td>75.16s</td><td>motion</td></tr>
+<tr><td>4419</td><td>75.52s</td><td>motion</td></tr>
+<tr><td>4428</td><td>75.67s</td><td>motion</td></tr>
+<tr><td>4434</td><td>75.78s</td><td>motion</td></tr>
+<tr><td>4443</td><td>75.93s</td><td>motion</td></tr>
+<tr><td>4449</td><td>76.03s</td><td>motion</td></tr>
+<tr><td>4458</td><td>76.19s</td><td>motion</td></tr>
+<tr><td>4476</td><td>76.49s</td><td>motion</td></tr>
+<tr><td>4482</td><td>76.60s</td><td>motion</td></tr>
+<tr><td>4500</td><td>76.90s</td><td>motion</td></tr>
+<tr><td>4524</td><td>77.31s</td><td>motion</td></tr>
+<tr><td>4533</td><td>77.47s</td><td>motion</td></tr>
+<tr><td>4545</td><td>77.67s</td><td>motion</td></tr>
+<tr><td>4557</td><td>77.88s</td><td>motion</td></tr>
+<tr><td>4572</td><td>78.13s</td><td>motion</td></tr>
+<tr><td>4605</td><td>78.70s</td><td>motion</td></tr>
+<tr><td>4611</td><td>78.80s</td><td>motion</td></tr>
+<tr><td>4638</td><td>79.26s</td><td>motion</td></tr>
+<tr><td>4644</td><td>79.36s</td><td>motion</td></tr>
+<tr><td>4647</td><td>79.42s</td><td>motion</td></tr>
+<tr><td>4678</td><td>79.95s</td><td>face</td></tr>
+<tr><td>4692</td><td>80.19s</td><td>motion</td></tr>
+<tr><td>4707</td><td>80.44s</td><td>motion</td></tr>
+<tr><td>4713</td><td>80.54s</td><td>motion</td></tr>
+<tr><td>4728</td><td>80.80s</td><td>motion</td></tr>
+<tr><td>4734</td><td>80.90s</td><td>motion</td></tr>
+<tr><td>4740</td><td>81.01s</td><td>motion</td></tr>
+<tr><td>4743</td><td>81.06s</td><td>motion</td></tr>
+<tr><td>4758</td><td>81.31s</td><td>motion</td></tr>
+<tr><td>4761</td><td>81.36s</td><td>motion</td></tr>
+<tr><td>4776</td><td>81.62s</td><td>motion</td></tr>
+<tr><td>4785</td><td>81.77s</td><td>motion</td></tr>
+<tr><td>4803</td><td>82.08s</td><td>motion</td></tr>
+<tr><td>4812</td><td>82.24s</td><td>motion</td></tr>
+<tr><td>4854</td><td>82.95s</td><td>motion</td></tr>
+<tr><td>4875</td><td>83.31s</td><td>motion</td></tr>
+<tr><td>4887</td><td>83.52s</td><td>motion</td></tr>
+<tr><td>4905</td><td>83.83s</td><td>motion</td></tr>
+<tr><td>4929</td><td>84.24s</td><td>motion</td></tr>
+<tr><td>4941</td><td>84.44s</td><td>motion</td></tr>
+<tr><td>4947</td><td>84.54s</td><td>motion</td></tr>
+<tr><td>4968</td><td>84.90s</td><td>motion</td></tr>
+<tr><td>5052</td><td>86.34s</td><td>motion</td></tr>
+<tr><td>5103</td><td>87.21s</td><td>motion</td></tr>
+<tr><td>5127</td><td>87.62s</td><td>motion</td></tr>
+<tr><td>5169</td><td>88.34s</td><td>motion</td></tr>
+<tr><td>5187</td><td>88.64s</td><td>motion</td></tr>
+<tr><td>5244</td><td>89.62s</td><td>motion</td></tr>
+<tr><td>5274</td><td>90.13s</td><td>motion</td></tr>
+<tr><td>5289</td><td>90.39s</td><td>motion</td></tr>
+<tr><td>5325</td><td>91.00s</td><td>motion</td></tr>
+
+</table>
+</body>
+</html>
