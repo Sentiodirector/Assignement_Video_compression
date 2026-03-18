@@ -1,105 +1,55 @@
 # Smart Behavioral Video Compression
-**Sentio Mind · POC Assignment · Project 2**
 
-GitHub: https://github.com/Sentiodirector/Assignement_Video_compression.git
-Branch: FirstName_LastName_RollNumber
+## Summary
 
----
+This project reduces CCTV video size while preserving behaviorally important content.
 
-## Why This Exists
+Pipeline used in solution.py:
 
-Four cameras running all day in a school building produce 40 to 80 GB of raw footage. Uploading that to the Sentio Mind server over a typical school internet connection takes 6 to 12 hours. That is not practical.
+1. Perceptual hash (pHash): drop near-duplicate frames with similarity > 0.95.
+2. Optical flow motion score: mark very low-motion frames as discard candidates.
+3. Haar face detection override: keep frame if a face is detected.
+4. Motion override: keep if motion is above threshold.
+5. Context rule: force-keep one frame every 3 seconds.
 
-Blindly compressing with ffmpeg throws away frames that contain people, which breaks the analysis. Your job is to build a smarter compressor — one that keeps every frame containing a human and aggressively discards empty hallway footage and near-duplicate frames.
+Kept frames are re-encoded to H.264 MP4 at 12 fps.
 
----
+## Run
 
-## What You Receive
+Requirements:
 
-```
-p2_video_compression/
-├── video_sample_1.mov          ← 2-3 min raw CCTV clip, download from dataset link
-├── video_compression.py        ← your template — copy to solution.py
-├── video_compression.json      ← schema for segments_kept.json
-└── README.md
-```
+- Python 3.9+
+- ffmpeg available on PATH, or imageio-ffmpeg installed (already included in requirements)
 
----
+Install and run:
 
-## What You Must Build
+1. pip install -r requirements.txt
+2. python solution.py
 
-Run `python solution.py` → it must produce:
+Input auto-detection order:
 
-1. `compressed_output.mp4` — H.264, 12 fps, at least 70% smaller than input
-2. `compression_report.html` — size comparison, duration comparison, thumbnail storyboard
-3. `segments_kept.json` — follows `video_compression.json` schema exactly
+1. video_sample_1.mov
+2. video_sample_1.mp4
+3. video_sample_1.avi
 
-### Decision Algorithm (implement in this exact order)
+## Output Files
 
-```
-For each frame:
+Running solution.py generates:
 
-Step 1 — pHash similarity
-  Compute perceptual hash of this frame.
-  If similarity to last kept frame > 0.95 → discard (near-duplicate).
+1. compressed_output.mp4
+2. compression_report.html
+3. segments_kept.json
 
-Step 2 — Motion score
-  Compute dense optical flow vs previous frame.
-  If motion_score < 0.05 → mark as discard candidate (static empty scene).
+## Download Video Artifacts From GitHub
 
-Step 3 — Face override
-  Run Haar face detection.
-  If any face found → keep this frame regardless of steps 1 and 2.
+For large media files in GitHub UI:
 
-Step 4 — Motion override
-  If no face found but motion_score > 0.15 → keep anyway.
+1. Open compressed_output.mp4 or demo.mp4 in the repository.
+2. Click View raw.
+3. Save/download from the opened raw file page.
 
-Step 5 — Context frame rule
-  Every 3 seconds of original video → force-keep one frame no matter what.
-```
+## Notes
 
-Then re-encode all kept frames to H.264 MP4 at 12 fps using ffmpeg.
-
-### Performance Targets
-
-- File size reduction: 70% or more
-- Processing speed: 2-minute video must finish in 10 seconds or less on a laptop
-
----
-
-## Hard Rules
-
-- Do not rename functions in `video_compression.py`
-- Do not change key names in `video_compression.json`
-- Output video must play in VLC without codec issues
-- `compression_report.html` must work offline
-- Python 3.9+, no Jupyter notebooks
-- ffmpeg must be installed: `sudo apt install ffmpeg`
-
-## Libraries
-
-```
-opencv-python==4.9.0   numpy==1.26.4   imagehash==4.3.1   Pillow==10.3.0
-```
-
----
-
-## Submit
-
-| # | File | What |
-|---|------|------|
-| 1 | `solution.py` | Working script |
-| 2 | `compressed_output.mp4` | Compressed video |
-| 3 | `compression_report.html` | Report with storyboard |
-| 4 | `segments_kept.json` | Segment log matching schema |
-| 5 | `demo.mp4` | Screen recording under 2 min |
-
-Push to your branch only. Do not touch main.
-
----
-
-## Bonus
-
-Auto-calibrate the motion threshold from the first 30 seconds of the video. Different cameras at different lighting levels need different thresholds — hardcoding 0.05 for every camera is fragile.
-
-*Sentio Mind · 2026*
+- compression_report.html is fully offline (no CDN dependency).
+- segments_kept.json includes summary stats and segment-level metadata for integration.
+- Motion thresholds are auto-calibrated from the first 30 seconds when possible.
