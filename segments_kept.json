@@ -1,0 +1,11 @@
+[
+  {
+    "segment_id": 1,
+    "start_sec": 0.0,
+    "end_sec": 122.23,
+    "frames_in_segment": 456,
+    "reason_kept": "face_detected",
+    "face_count_in_segment": 4,
+    "motion_score_avg": 0.0
+  }
+]
