@@ -37,28 +37,19 @@ OUTPUT_CRF             = 28     # ffmpeg quality: lower = better quality + large
 # ---------------------------------------------------------------------------
 
 def compute_phash(frame: np.ndarray) -> str:
-    """
-    Compute a perceptual hash of the frame.
-    Steps: resize to 32×32 grayscale → DCT → threshold at mean → flatten to bit string.
-    Return a string of '0' and '1' characters, length 64.
+    rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
+    img = Image.fromarray(rgb)
+    h = imagehash.phash(img)
 
-    You can use the imagehash library (imagehash.phash) or implement manually.
-    TODO: implement
-    """
-    # TODO
-    return "0" * 64
-
+    # convert to binary string (64 bits)
+    return bin(int(str(h), 16))[2:].zfill(64)
 
 def phash_similarity(h1: str, h2: str) -> float:
-    """
-    Compare two hash strings. Return 1.0 if identical, 0.0 if completely different.
-    Formula: 1.0 - (hamming_distance / length)
-    TODO: implement
-    """
     if not h1 or not h2 or len(h1) != len(h2):
         return 0.0
-    # TODO
-    return 0.0
+
+    dist = sum(c1 != c2 for c1, c2 in zip(h1, h2))
+    return 1.0 - dist / len(h1)
 
 
 # ---------------------------------------------------------------------------
@@ -66,16 +57,26 @@ def phash_similarity(h1: str, h2: str) -> float:
 # ---------------------------------------------------------------------------
 
 def compute_motion_score(prev_gray, curr_gray: np.ndarray) -> float:
-    """
-    Dense optical flow between two grayscale frames. Return mean magnitude, ~0.0-1.0.
-    If prev_gray is None, return 0.0.
-    TODO: cv2.calcOpticalFlowFarneback
-    Params: pyr_scale=0.5, levels=3, winsize=15, iterations=3, poly_n=5, poly_sigma=1.2
-    """
     if prev_gray is None:
         return 0.0
-    # TODO
-    return 0.0
+
+    flow = cv2.calcOpticalFlowFarneback(
+        prev_gray,
+        curr_gray,
+        None,
+        0.5,
+        3,
+        15,
+        3,
+        5,
+        1.2,
+        0,
+    )
+
+    mag, _ = cv2.cartToPolar(flow[..., 0], flow[..., 1])
+    score = np.mean(mag)
+
+    return score / (score + 1)
 
 
 # ---------------------------------------------------------------------------
@@ -83,14 +84,17 @@ def compute_motion_score(prev_gray, curr_gray: np.ndarray) -> float:
 # ---------------------------------------------------------------------------
 
 def has_face(frame: np.ndarray, cascade) -> bool:
-    """
-    True if at least one face detected. Use the Haar cascade passed in.
-    Equalise histogram on grayscale first for better CCTV detection.
-    TODO: cascade.detectMultiScale — scaleFactor=1.1, minNeighbors=3, minSize=(20,20)
-    """
-    # TODO
-    return False
+    gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
+    gray = cv2.equalizeHist(gray)
 
+    faces = cascade.detectMultiScale(
+        gray,
+        scaleFactor=1.1,
+        minNeighbors=3,
+        minSize=(20, 20),
+    )
+
+    return len(faces) > 0
 
 # ---------------------------------------------------------------------------
 # FRAME KEEP DECISION
@@ -102,19 +106,44 @@ def should_keep_frame(frame: np.ndarray,
                       last_kept_time_sec: float,
                       current_time_sec: float,
                       cascade) -> tuple:
-    """
-    Apply the 5-step decision algorithm from README in order.
-    Return: (keep: bool, reason: str, motion_score: float, face_found: bool)
 
-    Reason strings (use exactly these):
-      'face_detected', 'motion_above_threshold', 'context_frame',
-      'face_and_motion', 'discarded_duplicate', 'discarded_static'
+    curr_hash = compute_phash(frame)
 
-    TODO: implement
-    """
-    # TODO
-    return False, "discarded_static", 0.0, False
+    # Step 1: duplicate check
+    if prev_kept_hash:
+        sim = phash_similarity(curr_hash, prev_kept_hash)
+        if sim >= PHASH_THRESHOLD:
+            return False, "discarded_duplicate", 0.0, False
 
+    # Step 2: motion
+    prev_gray = None
+    if prev_frame is not None:
+        prev_gray = cv2.cvtColor(prev_frame, cv2.COLOR_BGR2GRAY)
+
+    curr_gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
+    motion = compute_motion_score(prev_gray, curr_gray)
+
+    # Step 3: face detection
+    face = has_face(frame, cascade)
+
+    # Step 4: decision logic
+    if face and motion >= MOTION_KEEP_THRESH:
+        return True, "face_and_motion", motion, True
+
+    if face:
+        return True, "face_detected", motion, True
+
+    if motion >= MOTION_KEEP_THRESH:
+        return True, "motion_above_threshold", motion, False
+
+    if current_time_sec - last_kept_time_sec >= CONTEXT_EVERY_SEC:
+        return True, "context_frame", motion, False
+
+    # discard cases
+    if motion <= MOTION_DISCARD_THRESH:
+        return False, "discarded_static", motion, False
+
+    return False, "discarded_static", motion, False
 
 # ---------------------------------------------------------------------------
 # THUMBNAIL HELPER
@@ -135,18 +164,32 @@ def frame_to_b64_thumb(frame: np.ndarray, width: int = 200) -> str:
 
 def write_frames_to_video(kept_frames: list, output_path: Path,
                           fps: float, frame_size: tuple):
-    """
-    Write kept_frames to a temporary file, then re-encode with ffmpeg to H.264 MP4.
 
-    Steps:
-      1. Write to temp_raw.avi using cv2.VideoWriter (mp4v codec)
-      2. Call ffmpeg: ffmpeg -y -i temp_raw.avi -vcodec libx264 -crf CRF -preset fast out.mp4
-      3. Delete temp_raw.avi
+    temp_path = "temp_raw.avi"
 
-    TODO: implement
-    """
-    # TODO
-    pass
+    out = cv2.VideoWriter(
+        temp_path,
+        cv2.VideoWriter_fourcc(*"mp4v"),
+        fps,
+        frame_size
+    )
+
+    for f in kept_frames:
+        out.write(f)
+
+    out.release()
+
+    subprocess.run([
+        "ffmpeg",
+        "-y",
+        "-i", temp_path,
+        "-vcodec", "libx264",
+        "-crf", str(OUTPUT_CRF),
+        "-preset", "fast",
+        str(output_path)
+    ])
+
+    Path(temp_path).unlink(missing_ok=True)
 
 
 # ---------------------------------------------------------------------------
@@ -154,19 +197,49 @@ def write_frames_to_video(kept_frames: list, output_path: Path,
 # ---------------------------------------------------------------------------
 
 def generate_compression_report(segments: list, stats: dict, output_path: Path):
-    """
-    Write a self-contained HTML file showing:
-      - Original vs compressed size (MB and % reduction)
-      - Original vs compressed duration (seconds)
-      - Processing time
-      - Storyboard grid: one thumbnail per segment
-      - Frames kept vs discarded count
 
-    No CDN. Inline CSS only. Must work offline.
-    TODO: implement
+    html = f"""
+    <html>
+    <head>
+    <style>
+    body {{ font-family: Arial; }}
+    .grid {{ display: flex; flex-wrap: wrap; }}
+    .card {{ margin: 10px; }}
+    img {{ width: 200px; }}
+    </style>
+    </head>
+    <body>
+
+    <h1>Compression Report</h1>
+
+    <p>Original Size: {stats['original_size_mb']} MB</p>
+    <p>Compressed Size: {stats['compressed_size_mb']} MB</p>
+    <p>Reduction: {stats['reduction_pct']}%</p>
+
+    <p>Original Duration: {stats['original_duration_sec']} sec</p>
+    <p>Compressed Duration: {stats['compressed_duration_sec']} sec</p>
+
+    <p>Processing Time: {stats['processing_time_sec']} sec</p>
+
+    <p>Frames Kept: {stats['frames_kept']}</p>
+    <p>Frames Discarded: {stats['frames_discarded_reasons']['total_discarded']}</p>
+
+    <div class="grid">
     """
-    # TODO
-    pass
+
+    for seg in segments:
+        html += f"""
+        <div class="card">
+            <img src="data:image/jpeg;base64,{seg['thumbnail_b64']}"/>
+            <p>Segment {seg['segment_id']}</p>
+            <p>{seg['start_sec']}s - {seg['end_sec']}s</p>
+        </div>
+        """
+
+    html += "</div></body></html>"
+
+    with open(output_path, "w") as f:
+        f.write(html)
 
 
 # ---------------------------------------------------------------------------
